@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}Test{% endblock %}
+{% block content %}
+<div class="card shadow-sm">
+  <div class="card-body p-4">
+    <h1 class="h5 mb-3">Savollar</h1>
+
+    {% if error %}
+      <div class="alert alert-danger">{{ error }}</div>
+    {% endif %}
+
+    <form method="post" action="/submit">
+      {% for q in questions %}
+      <div class="mb-4">
+        <div class="fw-semibold">{{ loop.index }}. {{ q.text }}</div>
+        {% for opt in q.options %}
+          <div class="form-check mt-2">
+            <input class="form-check-input" type="radio" name="q{{ q.id }}" id="{{ opt.id }}" value="{{ opt.trait }}" required>
+            <label class="form-check-label" for="{{ opt.id }}">{{ opt.label }}</label>
+          </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+
+      <button class="btn btn-primary" type="submit">Natijani ko‘rish</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

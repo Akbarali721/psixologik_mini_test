@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "text": "Yangi odamlar bilan tezda tanishishni yoqtirasizmi?",
+    "options": [
+      { "id": "1a", "label": "Ha, bu meni quvontiradi", "trait": "E" },
+      { "id": "1b", "label": "Yo‘q, ko‘proq yolg‘izlikni yoqtiraman", "trait": "I" }
+    ]
+  },
+  {
+    "id": 2,
+    "text": "Rejalashtirib ishlashni yoqtirasizmi yoki oqimga qarab?",
+    "options": [
+      { "id": "2a", "label": "Aniq reja bilan ishlayman", "trait": "J" },
+      { "id": "2b", "label": "Vaziyatga qarab moslashaman", "trait": "P" }
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Yechim topishda ko‘proq faktlarga tayanasizmi yoki g‘oyaga?",
+    "options": [
+      { "id": "3a", "label": "Faktlar, aniq ma'lumotlar muhim", "trait": "S" },
+      { "id": "3b", "label": "G‘oya va tasavvur menga yaqin", "trait": "N" }
+    ]
+  },
+  {
+    "id": 4,
+    "text": "Bahsda qarorlarni qanday qilasiz?",
+    "options": [
+      { "id": "4a", "label": "Mantiq va adolat asosida", "trait": "T" },
+      { "id": "4b", "label": "Hissiyot va insoniylikni hisobga olaman", "trait": "F" }
+    ]
+  },
+  {
+    "id": 5,
+    "text": "Kamida bir kunda bir necha odamsiz uchrashuvlar sizni charchatadimi?",
+    "options": [
+      { "id": "5a", "label": "Yo‘q, aksincha kuch olaman", "trait": "E" },
+      { "id": "5b", "label": "Ha, keyin yolg‘iz qolishim kerak", "trait": "I" }
+    ]
+  },
+  {
+    "id": 6,
+    "text": "Vazifalarni topshirishda oxirgi muddatdan oldin tayyor bo‘lamisiz?",
+    "options": [
+      { "id": "6a", "label": "Ha, oldindan tayyorlayman", "trait": "J" },
+      { "id": "6b", "label": "Ko‘pincha oxirida yakunlayman", "trait": "P" }
+    ]
+  },
+  {
+    "id": 7,
+    "text": "Yangi narsani o‘rganishda nimani afzal ko‘rasiz?",
+    "options": [
+      { "id": "7a", "label": "Qo‘lda ushlab, bosqichma-bosqich", "trait": "S" },
+      { "id": "7b", "label": "Katta rasmni tushunib, keyin detallar", "trait": "N" }
+    ]
+  },
+  {
+    "id": 8,
+    "text": "Mojoroda qanday yondashasiz?",
+    "options": [
+      { "id": "8a", "label": "Sovuqqon tahlil qilib, yechim topaman", "trait": "T" },
+      { "id": "8b", "label": "Hamma his-tuyg‘usini inobatga olaman", "trait": "F" }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+@"
+# Environment
+.env
+*.env
+app/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+
+# Databases
+*.db
+*.sqlite3
+"@ | Set-Content .gitignore
